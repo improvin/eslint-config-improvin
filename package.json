@@ -42,7 +42,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "minimatch": "^11.0.12",
+    "minimatch": "^11.0.19",
     "prettier": "^3.10.3",
     "typescript": "^6.0"
   },
